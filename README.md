@@ -1,156 +1,121 @@
-:::writing_block_placeholder:::
-```md
-<!-- ================= HEADER ================= -->
-
 <div align="center">
 
-# 👋 HI, I'M SHREYA JOSHI
+<h1>SHREYA JOSHI</h1>
 
-### Full Stack Developer | AI Enthusiast | MCA Student
+<h3>Full Stack Developer | AI Enthusiast | MCA Student</h3>
 
-Building intelligent applications and creating meaningful digital experiences.
+<br>
 
-<br/>
+<h3 style="color:#20C997;">
+Python | React.js | JavaScript | Node.js | AI
+</h3>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/shreyajoshi7012-arch)
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shreyajoshi7012@gmail.com)
+<br>
+
+<a href="https://github.com/shreyajoshi7012-arch">
+<img src="https://img.shields.io/badge/GitHub-Visit%20Profile-black?style=for-the-badge&logo=github">
+</a>
+
+<a href="mailto:shreyajoshi7012@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-Contact%20Me-orange?style=for-the-badge&logo=gmail&logoColor=white">
+</a>
+
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-blue?style=for-the-badge&logo=linkedin">
+</a>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Focus-Full%20Stack%20Development-20C997">
+<img src="https://img.shields.io/badge/Interest-Artificial%20Intelligence-purple">
+<img src="https://img.shields.io/badge/Status-MCA%20Student-blue">
 
 </div>
 
 ---
 
-<!-- ================= ABOUT ME ================= -->
+## 👩‍💻 ABOUT ME
 
-## 👩‍💻 About Me
+Hello! I'm Shreya Joshi, an MCA student and BCA graduate
+passionate about developing intelligent and user-focused applications.
 
-- 🎓 MCA Student | BCA Graduate.
-- 💻 Passionate about Full Stack Development.
-- 🤖 Interested in Artificial Intelligence and AI-powered applications.
-- 🚀 Experienced in developing interactive web applications.
-- 🌱 Currently expanding my knowledge of software development
-  and emerging technologies.
-- 🎯 Goal: Build innovative, scalable and user-focused applications.
-
----
-
-<!-- ================= TECHNICAL SKILLS ================= -->
-
-## 🛠️ Tech Stack & Skills
-
-### Programming Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### Frontend Development
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Backend Development
-
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-
-### Databases
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+- 🎓 Currently pursuing MCA (2025–2027).
+- 💻 Interested in Full Stack Development.
+- 🤖 Exploring AI-powered applications.
+- 🚀 Experienced in building interactive web applications.
+- 🌱 Continuously learning new technologies.
 
 ---
 
-<!-- ================= PROJECTS ================= -->
+## 🛠️ TECHNICAL SKILLS
 
-## 🚀 Featured Projects
+| Category | Technologies |
+|---|---|
+| Languages | Python, Java, JavaScript |
+| Frontend | React.js, HTML, CSS |
+| Backend | Node.js, Express.js |
+| Database | MySQL, MongoDB |
+| Tools | Git, GitHub, VS Code, Jupyter Notebook |
 
-### 1. Digital Twin – AI-Based Productivity System
+---
 
-An intelligent productivity management platform designed
-to analyze user activities and improve personal productivity.
+## 🚀 FEATURED PROJECTS
 
-**Key Features:**
-- AI-powered productivity predictions.
+### 01. Digital Twin – AI Productivity System
+
+An AI-powered productivity management platform.
+
+- Productivity prediction and analytics.
 - Burnout risk analysis.
 - Smart task management and schedule optimization.
-- Personality-based AI chatbot.
-- Productivity analytics and achievement tracking.
-- JWT authentication and secure user management.
+- Personalized AI chatbot.
+- JWT authentication and achievement tracking.
 
-**Tech Stack:** React.js, Node.js, Express.js, MySQL.
+**Technologies:** React.js, Node.js, Express.js, MySQL.
 
-🔗 [View Project](https://github.com/shreyajoshi7012-arch/Digital-Twin-AI-Based-Productivity-System-)
+### 02. Shopra – E-Commerce Website
 
----
+An interactive e-commerce platform with personalized product discovery.
 
-### 2. Shopra – E-Commerce Web Application
-
-A responsive e-commerce platform offering personalized
-product discovery and an interactive shopping experience.
-
-**Key Features:**
-- Multiple product categories and product filtering.
-- Personalized fashion recommendations based on body shape.
+- Product filtering based on body shape.
 - Makeup recommendations based on skin tone.
 - Skincare recommendations based on skin type.
 - Shopping cart and wishlist management.
-- AI-powered chatbot and interactive interface.
+- AI-powered chatbot.
 
-**Tech Stack:** React.js, JavaScript, HTML, CSS.
-
----
-
-<!-- ================= EDUCATION ================= -->
-
-## 🎓 Education
-
-| Qualification | Institution | Year |
-|---|---|---|
-| MCA | Late Bhausaheb Hiray S.S. Trust's Institute of Computer Application | 2025–2027 |
-| BCA | Shri M. D. Shah Mahila College of Arts and Commerce | 2022–2025 |
+**Technologies:** React.js, JavaScript, HTML, CSS.
 
 ---
 
-<!-- ================= GITHUB STATS ================= -->
+## 🎓 EDUCATION
 
-## 📊 GitHub Statistics
+- **MCA:** Late Bhausaheb Hiray S.S. Trust's Institute of Computer Application (2025–2027).
+- **BCA:** Shri M. D. Shah Mahila College of Arts and Commerce (2022–2025).
+
+---
+
+## 📊 GITHUB STATISTICS
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=shreyajoshi7012-arch&show_icons=true&theme=tokyonight&hide_border=true" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=shreyajoshi7012-arch&show_icons=true&theme=tokyonight&hide_border=true">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreyajoshi7012-arch&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreyajoshi7012-arch&layout=compact&theme=tokyonight&hide_border=true">
 
 </div>
 
 ---
 
-<!-- ================= CONNECT ================= -->
-
-## 🤝 Connect With Me
-
 <div align="center">
 
-📧 **Email:** shreyajoshi7012@gmail.com
+### ✨ CONNECT WITH ME
 
-💻 **GitHub:** [shreyajoshi7012-arch](https://github.com/shreyajoshi7012-arch)
+📧 shreyajoshi7012@gmail.com
 
 📍 Mumbai, Maharashtra, India
 
-<br/>
+**Thanks for visiting my profile!**
 
-### ⭐ Thanks for visiting my profile!
-
-*Always learning. Always building. Always improving.*
+⭐ Always Learning | Always Building | Always Growing
 
 </div>
-```
-:::
